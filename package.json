@@ -35,23 +35,23 @@
     "cannon-es": "0.20.0",
     "mongodb": "^7.9.1",
     "three": "0.187.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.6.2",
     "@stryker-mutator/core": "^10.1.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/three": "0.187.0",
     "@types/ws": "^8.18.2",
     "esbuild": "0.28.2",
     "fast-check": "^4.11.0",
-    "mongodb-memory-server": "^11.3.0",
-    "oxlint": "^1.94.0",
-    "playwright-core": "1.65.1",
+    "mongodb-memory-server": "^11.4.0",
+    "oxlint": "^1.96.0",
+    "playwright-core": "1.65.2",
     "prettier": "3.10.1",
     "tsrs": "^7.1.0-beta.tsrs4",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   }
 }
