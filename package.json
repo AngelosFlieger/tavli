@@ -33,25 +33,25 @@
     "@capacitor/core": "^8.6.2",
     "@capacitor/ios": "^8.6.2",
     "cannon-es": "0.20.0",
-    "mongodb": "^7.9.1",
+    "mongodb": "^7.10.1",
     "three": "0.187.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.3"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.6.2",
     "@stryker-mutator/core": "^10.1.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/three": "0.187.0",
     "@types/ws": "^8.18.2",
     "esbuild": "0.28.2",
     "fast-check": "^4.11.0",
     "mongodb-memory-server": "^11.3.0",
-    "oxlint": "^1.94.0",
-    "playwright-core": "1.65.1",
-    "prettier": "3.10.1",
+    "oxlint": "^1.98.0",
+    "playwright-core": "1.66.0",
+    "prettier": "3.10.3",
     "tsrs": "^7.1.0-beta.tsrs4",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.4"
   }
 }
